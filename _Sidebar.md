@@ -12,7 +12,7 @@
 
 ### [Sensor readings](api-reference#sensor-readings)
 
- - [Register new](api-reference#register-a-sensor)
+ - [Register new](api-reference#register-a-reading)
  - [Delete](api-reference#delete-a-reading)
  - [List](api-reference#list-sensor-readings)
  - [Retrieve a reading](api-reference#retrieve-a-reading)
