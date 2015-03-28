@@ -39,7 +39,7 @@ Status codes:
  - `400` Bad request
 
 Response body:
- - sensorsCount _int_
+ - count _int_
  - page _int_
  - data _array of [sensor](#response-2)_
 
