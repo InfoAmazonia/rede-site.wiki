@@ -47,7 +47,7 @@ Response body example:
 
 ```json
 {
-  "sensorsCount": 32,
+  "count": 32,
   "page": 1,
   "data": [
     {
