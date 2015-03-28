@@ -1,5 +1,7 @@
 # Table of Contents
-## [About the project](about)
+
+### [About the project](about)
+
 ## [API Reference](api-reference)
 
 ### [Sensors](api-reference#sensors)
