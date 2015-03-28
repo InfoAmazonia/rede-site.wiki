@@ -1,4 +1,4 @@
-## InfoAmazonia
+## Rede InfoAmazonia
 Water quality sensor platform.
 
  - [API Reference](api-reference)
