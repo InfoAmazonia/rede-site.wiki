@@ -41,7 +41,7 @@ Status codes:
 Response body:
  - sensorsCount (int)
  - page (int)
- - data (array of [sensor](#))
+ - data (array of [sensor](#response-2))
 
 Response body example:
 
