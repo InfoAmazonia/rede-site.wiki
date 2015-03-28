@@ -21,6 +21,48 @@ Status codes:
  - `400` Bad request
  - `401` Unauthorized
 
+On success, returns the created [sensor](response-4)
+
+### Update a sensor
+
+```
+PUT /api/v1/sensors/:id
+```
+
+**[Authentication] required**
+
+#### Input
+
+ - `name`: _string_ Sensor identification name 
+ - `latitude`: _number_ Sensor location latitude
+ - `longitude`: _number_ Sensor location longitude
+
+#### Response
+
+Status codes:
+ - `200` Ok
+ - `400` Bad request
+ - `401` Unauthorized
+ - `404` Not found
+
+On success, returns the updated [sensor](response-4)
+
+### Delete a sensor
+**Warning: deletes a sensor and all of its readings** 
+
+```
+DELETE /api/v1/sensor/:id
+```
+
+**[Authentication] required**
+
+#### Response
+
+Status codes:
+ - `204` Sensor deleted successfully
+ - `401` Unauthorized
+ - `404` Not found
+
 ### List sensors
 
 ```
@@ -39,9 +81,9 @@ Status codes:
  - `400` Bad request
 
 Response body:
- - count _int_
- - page _int_
- - data _array of [sensor](#response-2)_
+ - `count` _int_
+ - `page` _int_
+ - `data` _[[sensor](#response-4)]_
 
 Response body example:
 
@@ -115,6 +157,8 @@ Status codes:
  - `400` Bad request
  - `401` Unauthorized
 
+On success, returns the created [reading](response-6)
+
 ### List sensor readings
 
 ```
@@ -137,7 +181,7 @@ Status codes:
 
 Response body:
 
- - data _array of [reading](#response-4)_
+ - data _array of [reading](#response-6)_
 
 Response body example:
 
