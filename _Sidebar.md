@@ -2,7 +2,7 @@
 ## [About the project](about)
 ## [API Reference](api-reference)
 
-[Sensors](api-reference#sensors)
+### [Sensors](api-reference#sensors)
 
  - [Register new](api-reference#register-a-sensor)
  - [Update](api-reference#update-a-sensor)
@@ -10,7 +10,7 @@
  - [List](api-reference#list-sensors)
  - [Retrieve a sensor](api-reference#retrieve-a-sensor)
 
-[Sensor readings](api-reference#sensor-readings)
+### [Sensor readings](api-reference#sensor-readings)
 
  - [Register new](api-reference#register-a-sensor)
  - [Delete](api-reference#delete-a-reading)
