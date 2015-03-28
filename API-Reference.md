@@ -51,7 +51,7 @@ On success, returns the updated [sensor](#response-4)
 **Warning: deletes a sensor and all of its readings** 
 
 ```
-DELETE /api/v1/sensor/:id
+DELETE /api/v1/sensors/:id
 ```
 
 **[Authentication] required**
@@ -158,6 +158,21 @@ Status codes:
  - `401` Unauthorized
 
 On success, returns the created [reading](#response-7)
+
+### Delete a reading
+
+```
+DELETE /api/v1/readings/:id
+```
+
+**[Authentication] required**
+
+#### Response
+
+Status codes:
+ - `204` Reading deleted successfully
+ - `401` Unauthorized
+ - `404` Not found
 
 ### List sensor readings
 
