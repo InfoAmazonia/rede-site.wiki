@@ -1,5 +1,4 @@
-# Rede InfoAmazonia
-Water quality sensor platform
+## Water quality sensor platform
 
 ***
 
