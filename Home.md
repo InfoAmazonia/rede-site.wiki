@@ -1,1 +1,7 @@
-Welcome to the rede wiki!
+# Rede InfoAmazonia
+Water quality sensor platform
+
+***
+
+ - [API Reference](../api-reference)
+ - [Database Structure](../database-structure)
