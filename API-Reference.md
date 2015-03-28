@@ -21,7 +21,7 @@ Status codes:
  - `400` Bad request
  - `401` Unauthorized
 
-On success, returns the created [sensor](response-4)
+On success, returns the created [sensor](#response-4)
 
 ### Update a sensor
 
@@ -45,7 +45,7 @@ Status codes:
  - `401` Unauthorized
  - `404` Not found
 
-On success, returns the updated [sensor](response-4)
+On success, returns the updated [sensor](#response-4)
 
 ### Delete a sensor
 **Warning: deletes a sensor and all of its readings** 
@@ -157,7 +157,7 @@ Status codes:
  - `400` Bad request
  - `401` Unauthorized
 
-On success, returns the created [reading](response-6)
+On success, returns the created [reading](#response-7)
 
 ### List sensor readings
 
@@ -181,7 +181,7 @@ Status codes:
 
 Response body:
 
- - data _array of [reading](#response-6)_
+ - data _array of [reading](#response-7)_
 
 Response body example:
 
