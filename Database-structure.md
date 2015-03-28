@@ -5,6 +5,7 @@
 
 ## Sensor reading
 
+ - ID
  - Sensor ID
  - Timestamp
  - Water temperature
