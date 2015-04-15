@@ -2,6 +2,8 @@
 
 ## [About the project](about)
 
+## [Sensor data protocol](sensor-data-protocol)
+
 ## [API Reference](api-reference)
 
 ### [Sensors](api-reference#sensors)
